@@ -827,7 +827,7 @@ const versionInfoMap = {
         name: '测试版',
         description: '更新速度快，包含较多不稳定的新特性的版本',
         sortOrder: 0,
-        branches: ['gametest', 'vanilla', 'education', 'experiment', 'translator', 'documentation', 'langParity']
+        branches: ['vanilla', 'education', 'experiment', 'translator', 'documentation', 'langParity']
     },
     release: {
         name: '正式版',
@@ -862,7 +862,7 @@ const versionInfoMap = {
         sortOrder: 5,
         disableAdb: true,
         hidden: true,
-        branches: ['gametest']
+        branches: []
     },
     bds_preview: {
         name: '专用服务器预览版',
@@ -881,7 +881,7 @@ const versionInfoMap = {
         description: '包含部分开发者独有功能与开发中的新功能',
         sortOrder: 8,
         disableAutoMatch: true,
-        branches: ['gametest', 'vanilla', 'education', 'experiment']
+        branches: ['vanilla', 'education', 'experiment']
     }
 };
 const branchInfoMap = {

@@ -971,6 +971,10 @@
                                                     "Description": "",
                                                 },
                                                 {
+                                                    "Options": "interaction_hand",
+                                                    "Description": "",
+                                                },
+                                                {
                                                     "Options": "inventory",
                                                     "Description": "",
                                                 },
@@ -1388,6 +1392,10 @@
                                                     "Description": "",
                                                 },
                                                 {
+                                                    "Options": "interaction_hand",
+                                                    "Description": "",
+                                                },
+                                                {
                                                     "Options": "inventory",
                                                     "Description": "",
                                                 },
@@ -1567,6 +1575,10 @@
                                                 },
                                                 {
                                                     "Options": "head",
+                                                    "Description": "",
+                                                },
+                                                {
+                                                    "Options": "interaction_hand",
                                                     "Description": "",
                                                 },
                                                 {
@@ -3192,6 +3204,10 @@
                                                     "Description": "",
                                                 },
                                                 {
+                                                    "Options": "interaction_hand",
+                                                    "Description": "",
+                                                },
+                                                {
                                                     "Options": "inventory",
                                                     "Description": "",
                                                 },
@@ -3380,6 +3396,10 @@
                                                     "Description": "",
                                                 },
                                                 {
+                                                    "Options": "interaction_hand",
+                                                    "Description": "",
+                                                },
+                                                {
                                                     "Options": "inventory",
                                                     "Description": "",
                                                 },
@@ -3565,6 +3585,10 @@
                                                 },
                                                 {
                                                     "Options": "head",
+                                                    "Description": "",
+                                                },
+                                                {
+                                                    "Options": "interaction_hand",
                                                     "Description": "",
                                                 },
                                                 {
@@ -4428,6 +4452,10 @@
                                                 },
                                                 {
                                                     "Options": "head",
+                                                    "Description": "",
+                                                },
+                                                {
+                                                    "Options": "interaction_hand",
                                                     "Description": "",
                                                 },
                                                 {
@@ -10425,6 +10453,141 @@
                                     "type": "code",
                                     "content": [
                                         "{ \"test\": \"is_navigating\" }",
+                                    ],
+                                },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    "name": "is_owned_by_self",
+                    "id": "is_owned_by_self",
+                    "level": 2,
+                    "content": [
+                        "Returns true if the subject entity is owned by the calling entity.",
+                        {
+                            "type": "table",
+                            "rows": [
+                                {
+                                    "Name": "operator",
+                                    "Type": "String",
+                                    "Default": "equals",
+                                    "Description": [
+                                        "(Optional) The comparison to apply with 'value'.",
+                                        {
+                                            "type": "table",
+                                            "rows": [
+                                                {
+                                                    "Options": "!=",
+                                                    "Description": "Test for inequality.",
+                                                },
+                                                {
+                                                    "Options": "<",
+                                                    "Description": "Test for less-than the value.",
+                                                },
+                                                {
+                                                    "Options": "<=",
+                                                    "Description": "Test for less-than or equal to the value.",
+                                                },
+                                                {
+                                                    "Options": "<>",
+                                                    "Description": "Test for inequality.",
+                                                },
+                                                {
+                                                    "Options": "=",
+                                                    "Description": "Test for equality.",
+                                                },
+                                                {
+                                                    "Options": "==",
+                                                    "Description": "Test for equality.",
+                                                },
+                                                {
+                                                    "Options": ">",
+                                                    "Description": "Test for greater-than the value.",
+                                                },
+                                                {
+                                                    "Options": ">=",
+                                                    "Description": "Test for greater-than or equal to the value.",
+                                                },
+                                                {
+                                                    "Options": "equals",
+                                                    "Description": "Test for equality.",
+                                                },
+                                                {
+                                                    "Options": "not",
+                                                    "Description": "Test for inequality.",
+                                                },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    "Name": "subject",
+                                    "Type": "String",
+                                    "Default": "self",
+                                    "Description": [
+                                        "(Optional) The subject of this filter test.",
+                                        {
+                                            "type": "table",
+                                            "rows": [
+                                                {
+                                                    "Options": "block",
+                                                    "Description": "The block involved with the interaction.",
+                                                },
+                                                {
+                                                    "Options": "damager",
+                                                    "Description": "The damaging actor involved with the interaction.",
+                                                },
+                                                {
+                                                    "Options": "other",
+                                                    "Description": "The other member of an interaction, not the caller.",
+                                                },
+                                                {
+                                                    "Options": "parent",
+                                                    "Description": "The caller's current parent.",
+                                                },
+                                                {
+                                                    "Options": "player",
+                                                    "Description": "The player involved with the interaction.",
+                                                },
+                                                {
+                                                    "Options": "self",
+                                                    "Description": "The entity or object calling the test",
+                                                },
+                                                {
+                                                    "Options": "target",
+                                                    "Description": "The caller's current target.",
+                                                },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    "Name": "value",
+                                    "Type": "Boolean",
+                                    "Default": "",
+                                    "Description": "(Required) true or false.",
+                                },
+                            ],
+                        },
+                    ],
+                    "sections": [
+                        {
+                            "name": "Examples",
+                            "level": 4,
+                            "content": [
+                                "Full..",
+                                {
+                                    "type": "code",
+                                    "content": [
+                                        "{ \"test\": \"is_owned_by_self\", \"subject\": \"self\", \"operator\": \"equals\", \"value\": \"true\" }",
+                                    ],
+                                },
+                                "Short (using Defaults)..",
+                                {
+                                    "type": "code",
+                                    "content": [
+                                        "{ \"test\": \"is_owned_by_self\", \"value\": \"true\" }",
                                     ],
                                 },
                             ],
@@ -25252,12 +25415,6 @@
                                                         "The maximum distance considered during bandwidth optimizations. Any value below the max is interpolated to find optimization, and any value greater than or equal to this max results in max optimization.",
                                                     ],
                                                 },
-                                                {
-                                                    "section": "use_motion_prediction_hints",
-                                                    "content": [
-                                                        "When set to true, smaller motion packets will be sent during drop packet intervals, resulting in the same amount of packets being sent as without optimizations but with much less data being sent. This should be used when actors are travelling very quickly or teleporting to prevent visual oddities.",
-                                                    ],
-                                                },
                                             ],
                                         },
                                         {
@@ -25276,12 +25433,6 @@
                                                     "section": "max_optimized_distance",
                                                     "content": [
                                                         "The maximum distance considered during bandwidth optimizations. Any value below the max is interpolated to find optimization, and any value greater than or equal to this max results in max optimization.",
-                                                    ],
-                                                },
-                                                {
-                                                    "section": "use_motion_prediction_hints",
-                                                    "content": [
-                                                        "When set to true, smaller motion packets will be sent during drop packet intervals, resulting in the same amount of packets being sent as without optimizations but with much less data being sent. This should be used when actors are travelling very quickly or teleporting to prevent visual oddities.",
                                                     ],
                                                 },
                                             ],
@@ -26781,7 +26932,7 @@
                                             "Type": "List",
                                             "Default Value": "",
                                             "Description": [
-                                                "Defines how this entity behaves when leashed to another entity. The first preset which \"filter\" conditions are met will be applied; if none match, a default configuration is used instead.",
+                                                "Defines how this entity behaves when leashed to another entity. The server selects the first preset whose \"filter\" conditions are met when the entity is leashed; if none match, a default configuration is used instead. The selection is retained until the entity is unleashed, including when transferring the leash to another holder.",
                                                 {
                                                     "type": "table",
                                                     "rows": [
@@ -32322,5 +32473,5 @@
             ],
         },
     ],
-    "__OBJECTHASH__": "01fb22dcc080a68023c732efd6990f9ce8a0ed46",
+    "__OBJECTHASH__": "617d24b47a7cec7d41b781b206e76951a09d0339",
 }

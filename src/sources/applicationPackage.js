@@ -161,7 +161,7 @@ const entryAnalyzer = [
                 warn(`Unknown format version: ${formatVersion} - ${entryName}`);
             }
         },
-        versionsGroups: [['1.14.0', '1.20.20', '1.26.50', '1.26.60', '1.26.70']]
+        versionsGroups: [['1.14.0', '1.20.20', '1.26.50', '1.26.60', '1.26.70', '1.27.0']]
     },
     // {
     //     name: 'particle',
@@ -420,6 +420,7 @@ const entryAnalyzer = [
                 '1.26.50',
                 '1.26.60',
                 '1.26.70',
+                '1.27.0',
                 'beta'
             ]
         ]
